@@ -5,7 +5,7 @@ actually cost you per day, or per use?**
 
 Not a shopping list. Each item carries a purchase price, a resale value once it is sold, and
 either a holding period or a usage count — so a camera bought for ¥6,000, used 40 times, and
-resold for ¥3,500 reports ¥75 per use rather than ¥6,000 of sunk cost. Items you have not
+resold for ¥3,500 reports ¥62.50 per use rather than ¥6,000 of sunk cost. Items you have not
 bought yet sit in a watch state and are excluded from every total until they become real.
 
 It replaced a Markdown table I maintained by hand in Obsidian. The table worked until the
